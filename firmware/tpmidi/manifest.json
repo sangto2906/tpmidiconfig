@@ -1,6 +1,4 @@
 {
-  "product": "TPMidi",
-  "generated": "2026-11-17T10:30:38.8644089Z",
   "assets": [
     {
       "name": "TPMidi_release_28_A.tmim",
@@ -12,5 +10,7 @@
       "path": "firmware/tpmidi/TPMidi_release_28_B.tmim",
       "release": "tpmidi-v28"
     }
-  ]
+  ],
+  "product": "TPMidi",
+  "generated": "2026-12-08T09:45:31.9318331Z"
 }
