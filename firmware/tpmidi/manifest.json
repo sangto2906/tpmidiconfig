@@ -1,4 +1,5 @@
 {
+  "product": "TPMidi",
   "assets": [
     {
       "name": "TPMidi_release_28_A.tmim",
@@ -11,6 +12,5 @@
       "release": "tpmidi-v28"
     }
   ],
-  "product": "TPMidi",
-  "generated": "2026-12-08T09:45:31.9318331Z"
+  "generated": "2026-12-08T09:55:11.3838362Z"
 }

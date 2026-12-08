@@ -1,18 +1,18 @@
-/* Hallmark · genre: modern-minimal · macrostructure: Workbench · theme: Cobalt · enrichment: none · nav: N9 · footer: Ft2 */
+/* TProduction palette: matches the TPRODUCTION marketing site (assets/site.css). */
 :root {
-  --color-paper: oklch(98% 0.008 250);
-  --color-surface: oklch(100% 0 0);
-  --color-ink: oklch(22% 0.025 255);
-  --color-muted: oklch(52% 0.025 255);
-  --color-line: oklch(88% 0.016 250);
-  --color-accent: oklch(54% 0.19 258);
-  --color-accent-ink: oklch(100% 0 0);
-  --color-success: oklch(56% 0.15 150);
-  --color-danger: oklch(55% 0.2 28);
-  --color-focus: oklch(54% 0.19 258);
-  --font-display: "Segoe UI", system-ui, sans-serif;
-  --font-body: "Segoe UI", system-ui, sans-serif;
-  --font-mono: "Cascadia Mono", Consolas, monospace;
+  --color-paper: #f8f8f8;
+  --color-surface: #ffffff;
+  --color-ink: #1a1a1a;
+  --color-muted: #5e5e5e;
+  --color-line: #e0e0e0;
+  --color-accent: #d91a4f;
+  --color-accent-ink: #ffffff;
+  --color-success: #1b7a3a;
+  --color-danger: #c81e3c;
+  --color-focus: #ff3366;
+  --font-display: "IBM Plex Mono", ui-monospace, monospace;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -27,12 +27,29 @@
   --text-xl: 1.5rem;
   --text-surface-name: 1.0625rem;
   --text-surface-label: 0.875rem;
-  --text-surface-detail: 0.75rem;
-  --radius-sm: 6px;
-  --radius-md: 10px;
+  --text-surface-detail: 0.625rem;
+  --radius-sm: 0;
+  --radius-md: 0;
   --rule: 1px solid var(--color-line);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-fast: 120ms;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #1a1a1a;
+    --color-surface: #252525;
+    --color-ink: #f8f8f8;
+    --color-muted: #a6a6a6;
+    --color-line: #333333;
+    --color-accent: #ff3366;
+    --color-accent-ink: #1a1a1a;
+    --color-success: #5fd38a;
+    --color-danger: #ff6b86;
+    --color-focus: #ff3366;
+    color-scheme: dark;
+  }
 }
